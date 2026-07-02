@@ -1,0 +1,11 @@
+{
+    "name": "backend",
+    "version": "0.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "python manage.py runserver",
+        "migrate": "python manage.py migrate",
+        "test": "pytest",
+        "start": "daphne -b 0.0.0.0 -p 8000 app.asgi:application"
+    }
+}
